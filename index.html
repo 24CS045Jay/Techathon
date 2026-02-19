@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Classroom Monitor - AI-Powered Student Behavior Analysis</title>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- Inline styles for live feed (safe fallback) -->
+    <style>
+        .live-camera {
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        .camera-container {
+            border: 3px solid #00ff99;
+            border-radius: 12px;
+            padding: 10px;
+            background: #000;
+            display: inline-block;
+        }
+        .camera-container img {
+            width: 100%;
+            max-width: 900px;
+            border-radius: 8px;
+        }
+        .live-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #ff4d4d;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .live-dot {
+            width: 10px;
+            height: 10px;
+            background: red;
+            border-radius: 50%;
+            animation: blink 1.2s infinite;
+        }
+        @keyframes blink {
+            0% { opacity: 1; }
+            50% { opacity: 0.2; }
+            100% { opacity: 1; }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="nav-logo">
+            <i class="fas fa-brain"></i>
+            <span>Smart Classroom Monitor</span>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#features" class="nav-link">Features</a></li>
+            <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+            <li><a href="#dashboard" class="nav-link">Dashboard</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section id="home" class="hero">
+    <div class="hero-container">
+        <div class="hero-content">
+            <h1>AI-Powered Student Behavior Analysis</h1>
+            <p>
+                Real-time, privacy-preserving edge AI system that monitors
+                student engagement using NVIDIA Jetson Nano.
+            </p>
+            <div class="hero-buttons">
+                <a href="#dashboard" class="btn btn-primary">View Live Dashboard</a>
+                <a href="#how-it-works" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= FEATURES ================= -->
+<section id="features" class="features">
+    <div class="container">
+        <h2>Key Features</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-eye feature-icon"></i>
+                <h3>Real-Time Monitoring</h3>
+                <p>Live AI-based behavior detection using edge computing.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-shield-alt feature-icon"></i>
+                <h3>Privacy First</h3>
+                <p>All video processing happens locally on Jetson Nano.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-microchip feature-icon"></i>
+                <h3>Edge AI</h3>
+                <p>Low latency, no cloud dependency.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= HOW IT WORKS ================= -->
+<section id="how-it-works" class="how-it-works">
+    <div class="container">
+        <h2>How It Works</h2>
+        <ol>
+            <li>Camera captures classroom video</li>
+            <li>Jetson Nano performs AI inference</li>
+            <li>Student engagement is classified</li>
+            <li>Live feed is streamed to dashboard</li>
+        </ol>
+    </div>
+</section>
+
+<!-- ================= DASHBOARD ================= -->
+<section id="dashboard" class="dashboard-preview">
+    <div class="container">
+        <h2>Live Classroom Dashboard</h2>
+
+        <!-- ===== LIVE CAMERA FEED ===== -->
+        <div class="live-camera">
+            <div class="live-badge">
+                <span class="live-dot"></span> 
+            </div>
+            <div class="camera-container">
+                <img 
+                    src="http://172.16.110.28:8080/?action=stream"
+                    alt="Live Classroom Feed from Jetson Nano"
+                >
+                
+            </div>
+            <br>
+            LIVE EDGE AI STREAM
+            <p style="margin-top:10px;">
+                Real-time AI inference running on NVIDIA Jetson Nano
+            </p>
+        </div>
+
+        <!-- ===== STATIC DASHBOARD MOCK DATA ===== -->
+        <div class="dashboard-content">
+            <div class="engagement-overview">
+                <div class="engagement-card high">
+                    <h4>Engaged</h4>
+                    <div class="engagement-count">Live</div>
+                </div>
+                <div class="engagement-card low">
+                    <h4>Not Engaged</h4>
+                    <div class="engagement-count">Live</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="contact">
+    <div class="container">
+        <h2>Get Started</h2>
+        <p>AI-powered classroom monitoring using edge computing.</p>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+    <div class="container">
+        <p>© 2024 Smart Classroom Monitor | Edge AI Project</p>
+    </div>
+</footer>
+
+</body>
+</html>
